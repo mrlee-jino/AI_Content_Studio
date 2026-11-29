@@ -1,0 +1,3 @@
+# Core dependencies for AI Content Studio
+# Keep this list minimal for compatibility with different Windows PCs.
+Pillow>=10.0,<12.0
